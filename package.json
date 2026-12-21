@@ -28,7 +28,7 @@
     "cookie-universal-nuxt": "^2.1.1",
     "cross-env": "^5.2.0",
     "defu": "^6.1.2",
-    "lottie-web": "^5.6.8",
+    "lottie-web": "^5.13.0",
     "nuxt": "^2.16.1",
     "nuxt-healthcheck": "^1.0.1",
     "nuxt-storage": "^1.2.2",

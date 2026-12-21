@@ -1,4 +1,4 @@
-FROM node:14.21
+FROM node:24
 
 RUN mkdir -p /app
 EXPOSE 3000
