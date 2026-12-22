@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Checkout the repository 🎁
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Setting up the Bulle variable for later 💬
         run: echo "BULLE=$BULLE$(echo $LABELS > labels.json && cat labels.json | jq -r '.[]|.name'|grep prestabulle)" >> $GITHUB_OUTPUT
